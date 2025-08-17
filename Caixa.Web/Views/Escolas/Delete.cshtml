@@ -1,0 +1,23 @@
+@model Caixa.Web.Data.Escola
+@{
+    ViewData["Title"] = "Deletar Escola";
+}
+<h2>Deletar Escola</h2>
+<div>
+    <h4>Tem certeza que deseja deletar a escola <strong>@Model.Nome</strong>?</h4>
+    <form asp-action="DeleteConfirm" method="post">
+        <input type="hidden" asp-for="Id" />
+        <button type="submit" class="btn btn-danger">Deletar</button>
+        <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+    </form>
+</div>
+@if (Model.Turmas != null && Model.Turmas.Any())
+{
+    <h5>Turmas vinculadas:</h5>
+    <ul>
+        @foreach (var turma in Model.Turmas)
+        {
+            <li>@turma.Nome</li>
+        }
+    </ul>
+}

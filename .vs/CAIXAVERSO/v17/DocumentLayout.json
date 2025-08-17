@@ -1,0 +1,462 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|c:\\users\\raul\\source\\repos\\caixaverso\\caixa.web\\migrations\\20250815005404_addescola.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|solutionrelative:caixa.web\\migrations\\20250815005404_addescola.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|c:\\users\\raul\\source\\repos\\caixaverso\\caixa.web\\data\\caixadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|solutionrelative:caixa.web\\data\\caixadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|c:\\users\\raul\\source\\repos\\caixaverso\\caixa.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|solutionrelative:caixa.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|c:\\users\\raul\\source\\repos\\caixaverso\\caixa.web\\migrations\\caixadbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|solutionrelative:caixa.web\\migrations\\caixadbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|c:\\users\\raul\\source\\repos\\caixaverso\\caixa.web\\controllers\\turmascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|solutionrelative:caixa.web\\controllers\\turmascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|c:\\users\\raul\\source\\repos\\caixaverso\\caixa.web\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|solutionrelative:caixa.web\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|c:\\users\\raul\\source\\repos\\caixaverso\\caixa.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|solutionrelative:caixa.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|c:\\users\\raul\\source\\repos\\caixaverso\\caixa.web\\controllers\\escolascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|solutionrelative:caixa.web\\controllers\\escolascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|c:\\users\\raul\\source\\repos\\caixaverso\\caixa.web\\data\\escola.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|solutionrelative:caixa.web\\data\\escola.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|c:\\users\\raul\\source\\repos\\caixaverso\\caixa.web\\migrations\\20250813002654_addunique.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|solutionrelative:caixa.web\\migrations\\20250813002654_addunique.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|c:\\users\\raul\\source\\repos\\caixaverso\\caixa.web\\migrations\\20250813004250_addaluno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|solutionrelative:caixa.web\\migrations\\20250813004250_addaluno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|c:\\users\\raul\\source\\repos\\caixaverso\\caixa.web\\data\\aluno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|solutionrelative:caixa.web\\data\\aluno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|c:\\users\\raul\\source\\repos\\caixaverso\\caixa.web\\views\\alunos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|solutionrelative:caixa.web\\views\\alunos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|c:\\users\\raul\\source\\repos\\caixaverso\\caixa.web\\views\\alunos\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|solutionrelative:caixa.web\\views\\alunos\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|c:\\users\\raul\\source\\repos\\caixaverso\\caixa.web\\controllers\\alunoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|solutionrelative:caixa.web\\controllers\\alunoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|c:\\users\\raul\\source\\repos\\caixaverso\\caixa.web\\views\\turmas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|solutionrelative:caixa.web\\views\\turmas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|c:\\users\\raul\\source\\repos\\caixaverso\\caixa.web\\data\\turma.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|solutionrelative:caixa.web\\data\\turma.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|c:\\users\\raul\\source\\repos\\caixaverso\\caixa.web\\views\\turmas\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|solutionrelative:caixa.web\\views\\turmas\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|c:\\users\\raul\\source\\repos\\caixaverso\\caixa.web\\controllers\\erroscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|solutionrelative:caixa.web\\controllers\\erroscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|c:\\users\\raul\\source\\repos\\caixaverso\\caixa.web\\views\\shared\\errors\\notfound.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|solutionrelative:caixa.web\\views\\shared\\errors\\notfound.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|c:\\users\\raul\\source\\repos\\caixaverso\\caixa.web\\views\\turmas\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|solutionrelative:caixa.web\\views\\turmas\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|c:\\users\\raul\\source\\repos\\caixaverso\\caixa.web\\views\\turmas\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|solutionrelative:caixa.web\\views\\turmas\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|c:\\users\\raul\\source\\repos\\caixaverso\\caixa.web\\views\\turmas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|solutionrelative:caixa.web\\views\\turmas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|c:\\users\\raul\\source\\repos\\caixaverso\\caixa.web\\views\\escolas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|solutionrelative:caixa.web\\views\\escolas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|c:\\users\\raul\\source\\repos\\caixaverso\\caixa.web\\views\\escolas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|solutionrelative:caixa.web\\views\\escolas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|c:\\users\\raul\\source\\repos\\caixaverso\\caixa.web\\views\\escolas\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|solutionrelative:caixa.web\\views\\escolas\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|c:\\users\\raul\\source\\repos\\caixaverso\\caixa.web\\views\\escolas\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A4B8551E-057F-4953-B919-E0C4281F2141}|Caixa.Web\\Caixa.Web.csproj|solutionrelative:caixa.web\\views\\escolas\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20250815005404_AddEscola.cs",
+              "DocumentMoniker": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Migrations\\20250815005404_AddEscola.cs",
+              "RelativeDocumentMoniker": "Caixa.Web\\Migrations\\20250815005404_AddEscola.cs",
+              "ToolTip": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Migrations\\20250815005404_AddEscola.cs",
+              "RelativeToolTip": "Caixa.Web\\Migrations\\20250815005404_AddEscola.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T00:26:34.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\appsettings.json",
+              "RelativeDocumentMoniker": "Caixa.Web\\appsettings.json",
+              "ToolTip": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\appsettings.json",
+              "RelativeToolTip": "Caixa.Web\\appsettings.json",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-15T00:57:49.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Views\\Escolas\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Caixa.Web\\Views\\Escolas\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Views\\Escolas\\Delete.cshtml",
+              "RelativeToolTip": "Caixa.Web\\Views\\Escolas\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-15T00:55:58.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Views\\Escolas\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Caixa.Web\\Views\\Escolas\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Views\\Escolas\\Edit.cshtml",
+              "RelativeToolTip": "Caixa.Web\\Views\\Escolas\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-15T00:55:54.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Views\\Escolas\\Create.cshtml",
+              "RelativeDocumentMoniker": "Caixa.Web\\Views\\Escolas\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Views\\Escolas\\Create.cshtml",
+              "RelativeToolTip": "Caixa.Web\\Views\\Escolas\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-15T00:55:52.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Views\\Escolas\\Index.cshtml",
+              "RelativeDocumentMoniker": "Caixa.Web\\Views\\Escolas\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Views\\Escolas\\Index.cshtml",
+              "RelativeToolTip": "Caixa.Web\\Views\\Escolas\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-15T00:55:48.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EscolasController.cs",
+              "DocumentMoniker": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Controllers\\EscolasController.cs",
+              "RelativeDocumentMoniker": "Caixa.Web\\Controllers\\EscolasController.cs",
+              "ToolTip": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Controllers\\EscolasController.cs",
+              "RelativeToolTip": "Caixa.Web\\Controllers\\EscolasController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T00:55:40.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Escola.cs",
+              "DocumentMoniker": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Data\\Escola.cs",
+              "RelativeDocumentMoniker": "Caixa.Web\\Data\\Escola.cs",
+              "ToolTip": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Data\\Escola.cs",
+              "RelativeToolTip": "Caixa.Web\\Data\\Escola.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T00:53:26.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CaixaDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Migrations\\CaixaDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Caixa.Web\\Migrations\\CaixaDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Migrations\\CaixaDbContextModelSnapshot.cs",
+              "RelativeToolTip": "Caixa.Web\\Migrations\\CaixaDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAgwBoAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-15T00:49:55.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Views\\Alunos\\Index.cshtml",
+              "RelativeDocumentMoniker": "Caixa.Web\\Views\\Alunos\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Views\\Alunos\\Index.cshtml",
+              "RelativeToolTip": "Caixa.Web\\Views\\Alunos\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T00:46:57.443Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Caixa.Web\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Caixa.Web\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-13T00:45:37.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Views\\Alunos\\Create.cshtml",
+              "RelativeDocumentMoniker": "Caixa.Web\\Views\\Alunos\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Views\\Alunos\\Create.cshtml",
+              "RelativeToolTip": "Caixa.Web\\Views\\Alunos\\Create.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABsAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-13T00:44:44.107Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20250813004250_AddAluno.cs",
+              "DocumentMoniker": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Migrations\\20250813004250_AddAluno.cs",
+              "RelativeDocumentMoniker": "Caixa.Web\\Migrations\\20250813004250_AddAluno.cs",
+              "ToolTip": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Migrations\\20250813004250_AddAluno.cs",
+              "RelativeToolTip": "Caixa.Web\\Migrations\\20250813004250_AddAluno.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAUwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T00:42:56.529Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20250813002654_AddUnique.cs",
+              "DocumentMoniker": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Migrations\\20250813002654_AddUnique.cs",
+              "RelativeDocumentMoniker": "Caixa.Web\\Migrations\\20250813002654_AddUnique.cs",
+              "ToolTip": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Migrations\\20250813002654_AddUnique.cs",
+              "RelativeToolTip": "Caixa.Web\\Migrations\\20250813002654_AddUnique.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T00:39:48.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AlunosController.cs",
+              "DocumentMoniker": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Controllers\\AlunosController.cs",
+              "RelativeDocumentMoniker": "Caixa.Web\\Controllers\\AlunosController.cs",
+              "ToolTip": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Controllers\\AlunosController.cs",
+              "RelativeToolTip": "Caixa.Web\\Controllers\\AlunosController.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAmwA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T00:37:43.026Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Aluno.cs",
+              "DocumentMoniker": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Data\\Aluno.cs",
+              "RelativeDocumentMoniker": "Caixa.Web\\Data\\Aluno.cs",
+              "ToolTip": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Data\\Aluno.cs",
+              "RelativeToolTip": "Caixa.Web\\Data\\Aluno.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T00:35:43.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CaixaDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Data\\CaixaDbContext.cs",
+              "RelativeDocumentMoniker": "Caixa.Web\\Data\\CaixaDbContext.cs",
+              "ToolTip": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Data\\CaixaDbContext.cs",
+              "RelativeToolTip": "Caixa.Web\\Data\\CaixaDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T00:22:38.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Views\\Turmas\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Caixa.Web\\Views\\Turmas\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Views\\Turmas\\Delete.cshtml",
+              "RelativeToolTip": "Caixa.Web\\Views\\Turmas\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-12T23:46:53.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ErrosController.cs",
+              "DocumentMoniker": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Controllers\\ErrosController.cs",
+              "RelativeDocumentMoniker": "Caixa.Web\\Controllers\\ErrosController.cs",
+              "ToolTip": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Controllers\\ErrosController.cs",
+              "RelativeToolTip": "Caixa.Web\\Controllers\\ErrosController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T23:41:40.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "NotFound.cshtml",
+              "DocumentMoniker": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Views\\Shared\\Errors\\NotFound.cshtml",
+              "RelativeDocumentMoniker": "Caixa.Web\\Views\\Shared\\Errors\\NotFound.cshtml",
+              "ToolTip": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Views\\Shared\\Errors\\NotFound.cshtml",
+              "RelativeToolTip": "Caixa.Web\\Views\\Shared\\Errors\\NotFound.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-12T23:40:26.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Edit.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Views\\Turmas\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "Caixa.Web\\Views\\Turmas\\Edit.cshtml.cs",
+              "ToolTip": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Views\\Turmas\\Edit.cshtml.cs",
+              "RelativeToolTip": "Caixa.Web\\Views\\Turmas\\Edit.cshtml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T23:39:18.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Views\\Turmas\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Caixa.Web\\Views\\Turmas\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Views\\Turmas\\Edit.cshtml",
+              "RelativeToolTip": "Caixa.Web\\Views\\Turmas\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-12T23:33:54.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Turma.cs",
+              "DocumentMoniker": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Data\\Turma.cs",
+              "RelativeDocumentMoniker": "Caixa.Web\\Data\\Turma.cs",
+              "ToolTip": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Data\\Turma.cs",
+              "RelativeToolTip": "Caixa.Web\\Data\\Turma.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAABBwBEAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T23:21:28.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Program.cs",
+              "RelativeDocumentMoniker": "Caixa.Web\\Program.cs",
+              "ToolTip": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Program.cs",
+              "RelativeToolTip": "Caixa.Web\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T23:05:42.879Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Views\\Turmas\\Create.cshtml",
+              "RelativeDocumentMoniker": "Caixa.Web\\Views\\Turmas\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Views\\Turmas\\Create.cshtml",
+              "RelativeToolTip": "Caixa.Web\\Views\\Turmas\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-12T22:45:47.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Views\\Turmas\\Index.cshtml",
+              "RelativeDocumentMoniker": "Caixa.Web\\Views\\Turmas\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Views\\Turmas\\Index.cshtml",
+              "RelativeToolTip": "Caixa.Web\\Views\\Turmas\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-12T22:43:24.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TurmasController.cs",
+              "DocumentMoniker": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Controllers\\TurmasController.cs",
+              "RelativeDocumentMoniker": "Caixa.Web\\Controllers\\TurmasController.cs",
+              "ToolTip": "C:\\Users\\Raul\\source\\repos\\CAIXAVERSO\\Caixa.Web\\Controllers\\TurmasController.cs",
+              "RelativeToolTip": "Caixa.Web\\Controllers\\TurmasController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T22:42:15.026Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

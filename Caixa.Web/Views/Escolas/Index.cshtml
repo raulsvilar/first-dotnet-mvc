@@ -1,0 +1,42 @@
+@model IEnumerable<Caixa.Web.Data.Escola>
+@{
+    ViewData["Title"] = "Escolas";
+}
+<h2>Escolas</h2>
+<a asp-action="Create" class="btn btn-primary mb-2">Nova Escola</a>
+<table class="table">
+    <thead>
+        <tr>
+            <th>Nome</th>
+            <th>Turmas</th>
+            <th>Ações</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var escola in Model)
+        {
+            <tr>
+                <td>@escola.Nome</td>
+                <td>
+                    @if (escola.Turmas != null && escola.Turmas.Any())
+                    {
+                        <ul>
+                        @foreach (var turma in escola.Turmas)
+                        {
+                            <li>@turma.Nome</li>
+                        }
+                        </ul>
+                    }
+                    else
+                    {
+                        <span>Nenhuma turma vinculada</span>
+                    }
+                </td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@escola.Id" class="btn btn-secondary">Editar</a>
+                    <a asp-action="Delete" asp-route-id="@escola.Id" class="btn btn-danger">Deletar</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

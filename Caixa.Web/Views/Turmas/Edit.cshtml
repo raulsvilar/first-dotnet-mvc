@@ -1,0 +1,25 @@
+﻿@model Caixa.Web.Data.Turma
+
+@{
+    ViewData["Title"] = "Editar Turma";
+}
+
+<h2 class="mb-4">Editar Turma</h2>
+
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <form asp-action="Edit" method="post" class="card p-4 shadow-sm">
+            <input type="hidden" asp-for="Id" />
+            <div class="mb-3">
+                <label asp-for="Nome" class="form-label">Nome da Turma</label>
+                <input asp-for="Nome" class="form-control" />
+            </div>
+            <div class="mb-3">
+                <label asp-for="Professor" class="form-label">Nome do Professor</label>
+                <input asp-for="Professor" class="form-control" />
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Salvar</button>
+            <button type="submit" class="btn btn-secondary w-100">Cancelar</button>
+        </form>
+    </div>
+</div>

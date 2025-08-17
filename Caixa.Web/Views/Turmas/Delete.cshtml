@@ -1,0 +1,10 @@
+﻿@using Caixa.Web.Data
+@model Turma
+
+<h3>Você tem certeza que deseja remover a turma "@Model.Nome"?</h3>
+
+<form asp-action="DeleteConfirm" method="post">
+    <input type="hidden" asp-for="Id" />
+    <button type="submit" class="btn btn-danger">Deletar</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+</form>
